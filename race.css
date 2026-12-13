@@ -6,3 +6,9 @@
 @media(max-width:850px){.status{display:none}.pick{font-size:12px}.routes{grid-template-columns:1fr}#list{display:flex;flex-wrap:wrap;padding:0;margin-bottom:15px}.map{font-size:13px}.map small{display:none}.features{grid-template-columns:1fr;gap:0}}
 @media(max-width:660px){.nav{height:58px}.brand{font-size:22px}.brand i{width:16px;height:14px;margin-right:5px}nav{gap:12px;font-size:12px}.stage{display:block;padding:30px 0 8px}.hero{background-position:60% center}.copy{text-align:center}.eyebrow{font-size:10px}.copy .eyebrow{justify-content:center}h1{font-size:16vw;margin-top:15px}.subtitle{font-size:4.5vw}.copy p{font-size:14px;margin:12px auto}.cta{display:none}.identity{margin:8px auto}.identity small{font-size:10px}.line h2{font-size:16px}#fleet{gap:5px}.pick{padding:9px 2px;font-size:clamp(8px,2.2vw,12px);letter-spacing:-.02em}.pick img{margin-bottom:8px}.stats,.stats small{font-size:9px;letter-spacing:.04em}.stats strong{font-size:15px}#maps,#game{padding-top:52px}.landscape{min-height:310px}.map{padding:10px}.foot{gap:20px}#release{grid-template-columns:1fr;padding:25px}#release img{width:82%;margin:auto}.nav nav a:first-child{display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+h1{letter-spacing:-.025em;-webkit-text-stroke:0;font-size:min(6.65vw,96px);line-height:.98}
+.identity h2,.big{letter-spacing:-.015em}
+.cta span{font-size:0;width:11px;height:11px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg) translate(-1px,-1px)}
+.cta{min-height:49px}
+@media(max-width:660px){h1{font-size:15vw}}
